@@ -18,7 +18,7 @@ pinout:
   # Inputs
   ui[0]: "input J"
   ui[1]: "input K"
-  ui[2]: "input Clk"
+  ui[2]: ""
   ui[3]: ""
   ui[4]: ""
   ui[5]: ""
